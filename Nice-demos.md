@@ -1,1 +1,1 @@
-Welcome to the zillah wiki!
+Welcome to the Zillah wiki!
